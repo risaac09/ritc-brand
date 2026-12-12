@@ -457,7 +457,7 @@ Honest accounting of what is not settled.
 
 1. **No canonical club brand book.** This document covers social graphics. It is
    not a substitute for guidelines from the club's designer, and it should not
-   be cited to the board as one. Worth a direct ask to M. Fox or the designer.
+   be cited to the board as one. Worth a direct ask to Subject 2 or the designer.
 2. **Sand and Ebony have no CMYK values** and their hex values are screen-sampled
    from a colorway sheet, not read from a print file. Do not send them to a
    printer as they stand.
