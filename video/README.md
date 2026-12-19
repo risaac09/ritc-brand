@@ -159,7 +159,7 @@ Same config, same steps, through the toolkit CLI:
 cd ~/rubinstein-productions-toolkit/production
 CFG=~/ritc-brand/video/resolve-config.json
 python3 resolve_workflow.py --config $CFG new-project RITC-2026-09-16-tuesday-800s
-python3 resolve_workflow.py --config $CFG import-media /Volumes/Archive/RITC/2026-09-16 --camera gh7
+python3 resolve_workflow.py --config $CFG import-media <footage-folder>/2026-09-16 --camera gh7
 python3 resolve_workflow.py --config $CFG import-media ~/ritc-brand/exports/tuesday-800s-title.png ~/ritc-brand/exports/tuesday-800s-end.png --bin Graphics/Cards
 python3 resolve_workflow.py --config $CFG build-timeline tuesday-800s --intro ~/ritc-brand/exports/tuesday-800s-title.png --outro ~/ritc-brand/exports/tuesday-800s-end.png --intro-duration 1.5
 python3 resolve_workflow.py --config $CFG render reel --name tuesday-800s
@@ -190,8 +190,7 @@ Same discipline as `brand/BRAND.md` section 8.
 7. **The standing workout line is a placeholder.** `endCard.cta` is
    `{{STANDING_WORKOUT_LINE}}` until the club confirms day, time, and
    place.
-8. **The client-facing post log lives in a workbook on iCloud Desktop**
-   (`RITC-Social-Media-Tracking-System.xlsx`), outside this repo.
+8. **The committee-facing post log lives outside this repo.**
    `video/log.csv` is the working record; reconciling the two is a separate
    task.
 9. **Two servers, one socket.** If the community `davinci-resolve-mcp`

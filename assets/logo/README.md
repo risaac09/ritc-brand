@@ -90,7 +90,7 @@ CSS instead of needing a PNG per colour. The PNG variants (`-navy`, `-white`,
    point star, the star column, and HOPE. The star currently in
    `brand/marks.js` is drawn from geometry rather than from a club file, and
    the anchor here is extracted from the badge rather than drawn, for the
-   reasons above. Requested in `docs/email-moriah-asset-request.md`.
+   reasons above. Requested in `docs/asset-request.md`.
 
 ## A note on the tooling
 

@@ -36,7 +36,7 @@ So this is not a redesign job. It is a file-format job.
    drawn as a stand-in, and the anchor is extracted out of the badge, where the
    wordmark crosses it and takes letter-shaped gaps out of the shank and the
    flukes. That extraction reads cleanly at about 120px and below and shows the
-   damage above it. Requested in `docs/email-moriah-asset-request.md`.
+   damage above it. Requested in `docs/asset-request.md`.
 
 3. **Colour variants of the badge**, if convenient: full colour, a white
    knockout, and a single-colour version, as transparent PNG and SVG. Not

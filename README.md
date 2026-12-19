@@ -69,7 +69,7 @@ These need a person, not more code:
   five-point star, star column, HOPE). Everything in `assets/logo/` is derived
   from a 1025px raster, and the extracted anchor is clean under about 120px and
   shows artifacts above that. Requested in
-  `docs/email-moriah-asset-request.md`.
+  `docs/asset-request.md`.
 - **Art for the pennant**, the navy burgee on the Sand tee. Confirmed an
   official mark 2026-09-13, but there is no file for it, only an observation
   from a photograph, so no template uses it.

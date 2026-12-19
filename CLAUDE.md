@@ -2,8 +2,8 @@
 
 Rhode Island Track Club internal repo for brand, graphics, and social media.
 Isaac Rubinstein is the club's social media manager and photographer. Every
-file here is client work for a 501(c)(3) running club in Providence, not
-Rubinstein Productions material. Do not import RP or Say Why voice, palette,
+file here belongs to a 501(c)(3) running club in Providence, not to
+Rubinstein Productions. Do not import RP or Say Why voice, palette,
 or intro cards into anything in this repo.
 
 Read `brand/BRAND.md` before touching a template, a caption, or a video. It
@@ -20,8 +20,8 @@ is the guide. This file only tells you how to work inside it.
 3. `video/README.md`. The reel and video lane, built on the same tokens.
 4. `assets/logo/README.md`. Which logo files are trustworthy at which size.
 
-`stack-data/context/rhode-island-track-club-brand.md` is older than this repo
-and carries a superseded palette. Where they disagree, this repo wins.
+Any older brand note outside this repo carries a superseded palette. Where they
+disagree, this repo wins.
 
 ## Constraints that are not preferences
 
